@@ -13,7 +13,7 @@ const xml2js = require('xml2js');
 const MEDIUM_FEED_URL = 'https://medium.com/feed/@juanmaphd';
 const OUTPUT_FILE = path.join(__dirname, '../content/writing.json');
 
-const TITLE_CASE_LOWER = new Set(['a','an','and','as','at','but','by','for','from','if','in','nor','of','on','or','so','the','to','up','via','vs','with','yet']);
+const TITLE_CASE_LOWER = new Set(['a','an','and','as','at','but','by','de','del','en','for','from','if','in','nor','of','on','or','so','the','to','up','via','vs','with','yet']);
 
 function toTitleCase(str) {
   const words = str.split(/(\s+|[—–-])/);
@@ -72,7 +72,7 @@ function extractPosts(parsedFeed) {
 
     // Clean up excerpt: remove HTML, remove Medium link text, truncate
     let excerpt = description.replace(/<[^>]*>/g, '');
-    excerpt = excerpt.replace(/Continue reading on Medium[^]*$/, '').trim();
+    excerpt = excerpt.replace(/Continue reading on [^]*$/, '').trim();
     excerpt = excerpt.substring(0, 150) || '';
 
     const post = {
@@ -128,6 +128,9 @@ async function main() {
     console.log('🏷️  Filtering by tags...');
     const { essays, creative } = extractPosts(parsedFeed);
     
+    // A blocked or empty feed must not wipe the published lists.
+    if (!essays.length && !creative.length) throw new Error('No essay or creative posts in the feed');
+
     console.log('💾 Updating writing.json...');
     await updateWritingJson(essays, creative);
     

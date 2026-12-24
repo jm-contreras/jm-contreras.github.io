@@ -8,22 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20260709" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261224" />
   <script>(function(){try{var t=localStorage.getItem('theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');}catch(e){}})();</script>
-  <link rel="canonical" href="https://juanma.phd/writing" />
+  <link rel="canonical" href="https://juanma.phd/writing/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content="#faf9f7" />
   <!-- Open Graph -->
   <meta property="og:title" content="Writing — Juan Manuel Contreras" />
   <meta property="og:description" content="Writing by Juan Manuel Contreras: essays and creative pieces on AI, cognition, and culture." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://juanma.phd/writing" />
-  <meta property="og:image" content="https://juanma.phd/assets/img/headshot-square.jpg" />
+  <meta property="og:url" content="https://juanma.phd/writing/" />
+  <meta property="og:image" content="https://juanma.phd/assets/img/og-card.png" />
   <!-- Twitter -->
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Writing — Juan Manuel Contreras" />
   <meta name="twitter:description" content="Writing by Juan Manuel Contreras: essays and creative pieces on AI, cognition, and culture." />
-  <meta name="twitter:image" content="https://juanma.phd/assets/img/headshot-square.jpg" />
+  <meta name="twitter:image" content="https://juanma.phd/assets/img/og-card.png" />
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-D8SW91J6BN"></script>
@@ -42,15 +42,15 @@
         <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
       </button>
-      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
       <nav class="site-nav" id="site-nav">
+        <a href="/#work">Work</a>
         <a href="/#about">About</a>
-        <a href="/#experience">Experience</a>
-        <a href="/research">Research</a>
-        <a href="/writing">Writing</a>
-        <a href="/speaking">Speaking</a>
+        <a href="/research/">Research</a>
+        <a href="/writing/" aria-current="page">Writing</a>
+        <a href="/speaking/">Speaking</a>
         <a href="/#contact">Contact</a>
       </nav>
     </div>
@@ -62,25 +62,76 @@
     <!-- Essays Section -->
     <section class="writing-section">
       <h2>Essays</h2>
+      <!-- Written by scripts/render-lists.js from content/writing.json -->
       <ul class="essays-list">
-        <li class="post-item">
-          <img src="/assets/img/flynn-effect.jpg" alt="Why AI Won't Make Us Dumber: The Next Flynn Effect" class="post-image" loading="lazy">
-          <div class="post-content">
-            <h3>Why AI Won't Make Us Dumber: The Next Flynn Effect</h3>
-            <p class="post-date">Forthcoming</p>
-          </div>
-        </li>
+        <!-- list:essays -->
+          <li class="post-item">
+            <img src="/assets/img/posts/llm-self-reports/self_report_vs_human.png" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="/writing/llm-self-report-behavior-gap/">The LLM Self-Report–Behavior Gap</a></h3>
+              <p class="post-date">April 2026</p>
+              <p class="post-excerpt">If you ask an LLM the questions from a personality test, it will give you coherent, consistent answers. Another LLM will give you systematically different answers. What do these responses mean?</p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://cdn-images-1.medium.com/max/2048/1*wnY8XbnEjGkRCt_7AGusug.jpeg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://juanmaphd.medium.com/why-tech-products-should-be-designed-alongside-psychologists-f929cab3dda0?source=rss-b626c64c5e16------2" target="_blank" rel="noopener">Why Tech Products Should Be Designed Alongside Psychologists</a></h3>
+              <p class="post-date">March 2022</p>
+              <p class="post-excerpt">This essay was published by The Decision Lab on March 24, 2022.</p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://cdn-images-1.medium.com/max/1170/0*XTL7jqrfXTacCWPX.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://medium.com/data-science/three-questions-for-a-data-science-manager-7d5ccc0a06de?source=rss-b626c64c5e16------2" target="_blank" rel="noopener">Three Questions for a Data Science Manager</a></h3>
+              <p class="post-date">August 2021</p>
+              <p class="post-excerpt">A framework for data science management</p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://cdn-images-1.medium.com/max/1000/0*Xx19Cx5XbSnhAJWm.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://juanmaphd.medium.com/returning-to-a-new-place-3f94a41f8856?source=rss-b626c64c5e16------2" target="_blank" rel="noopener">Returning to a New Place</a></h3>
+              <p class="post-date">August 2021</p>
+              <p class="post-excerpt">Every year, I return to my hometown of La Paz in the Andean altiplano of Bolivia. Every time, the city seems unchanged at first. Its…</p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://cdn-images-1.medium.com/max/1561/0*CRSV37vJLfsicaJg.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://juanmaphd.medium.com/americans-from-elsewhere-4e3744bdafb5?source=rss-b626c64c5e16------2" target="_blank" rel="noopener">Americans from Elsewhere</a></h3>
+              <p class="post-date">August 2021</p>
+              <p class="post-excerpt">There is a group of people in the United States with roots in Latin America who are described interchangeably as Latinx, Latino, or…</p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://cdn-images-1.medium.com/max/600/0*N3cOnFXIxbTIQrwo.JPG" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://juanmaphd.medium.com/la-brecha-pol%C3%ADtica-en-bolivia-746520ee4bd9?source=rss-b626c64c5e16------2" target="_blank" rel="noopener">La Brecha Política en Bolivia</a></h3>
+              <p class="post-date">March 2021</p>
+              <p class="post-excerpt">Este ensayo fue publicado en el periódico Página Siete el 22 de marzo de 2021.</p>
+            </div>
+          </li>
+        <!-- /list -->
       </ul>
-      <ul class="essays-list" id="essays-list">
-        <!-- Populated by JavaScript from writing.json -->
-      </ul>
+      <p class="latest"><span class="latest-label">Forthcoming</span> Why AI Won't Make Us Dumber: The Next Flynn Effect</p>
     </section>
 
     <!-- Creative Section -->
     <section class="writing-section">
       <h2>Creative</h2>
-      <ul class="creative-list" id="creative-list">
-        <!-- Populated by JavaScript from writing.json -->
+      <ul class="creative-list">
+        <!-- list:creative -->
+          <li class="post-item">
+            <img src="https://cdn-images-1.medium.com/max/1536/1*FVOzAJW0q46NthqLM6wr4A.png" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://juanmaphd.medium.com/your-year-with-chatgpt-28e208042b5d?source=rss-b626c64c5e16------2" target="_blank" rel="noopener">Your Year with ChatGPT</a></h3>
+              <p class="post-date">January 2026</p>
+              <p class="post-excerpt">A Year of Asking a Calculator If Your Friends Hate You</p>
+            </div>
+          </li>
+        <!-- /list -->
       </ul>
     </section>
   </main>
@@ -91,6 +142,6 @@
     </div>
   </footer>
 
-  <script src="/assets/js/site.js?v=20260622" defer></script>
+  <script src="/assets/js/site.js?v=20261224" defer></script>
 </body>
 </html>

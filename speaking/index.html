@@ -8,22 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20260709" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261224" />
   <script>(function(){try{var t=localStorage.getItem('theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');}catch(e){}})();</script>
-  <link rel="canonical" href="https://juanma.phd/speaking" />
+  <link rel="canonical" href="https://juanma.phd/speaking/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content="#faf9f7" />
   <!-- Open Graph -->
   <meta property="og:title" content="Speaking — Juan Manuel Contreras" />
   <meta property="og:description" content="Podcast interviews, conference talks, and panels featuring Juan Manuel Contreras." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://juanma.phd/speaking" />
-  <meta property="og:image" content="https://juanma.phd/assets/img/headshot-square.jpg" />
+  <meta property="og:url" content="https://juanma.phd/speaking/" />
+  <meta property="og:image" content="https://juanma.phd/assets/img/og-card.png" />
   <!-- Twitter -->
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Speaking — Juan Manuel Contreras" />
   <meta name="twitter:description" content="Podcast interviews, conference talks, and panels featuring Juan Manuel Contreras." />
-  <meta name="twitter:image" content="https://juanma.phd/assets/img/headshot-square.jpg" />
+  <meta name="twitter:image" content="https://juanma.phd/assets/img/og-card.png" />
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-D8SW91J6BN"></script>
@@ -42,15 +42,15 @@
         <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
       </button>
-      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
       <nav class="site-nav" id="site-nav">
+        <a href="/#work">Work</a>
         <a href="/#about">About</a>
-        <a href="/#experience">Experience</a>
-        <a href="/research">Research</a>
-        <a href="/writing">Writing</a>
-        <a href="/speaking">Speaking</a>
+        <a href="/research/">Research</a>
+        <a href="/writing/">Writing</a>
+        <a href="/speaking/" aria-current="page">Speaking</a>
         <a href="/#contact">Contact</a>
       </nav>
     </div>
@@ -58,8 +58,109 @@
 
   <main class="container">
     <h1>Speaking</h1>
-    <ul class="speaking-list" id="speaking-list">
-      <!-- Populated by JavaScript from speaking.json -->
+    <!-- Written by scripts/render-lists.js from content/speaking.json -->
+    <ul class="speaking-list">
+      <!-- list:talks -->
+          <li class="post-item">
+            <img src="https://img.youtube.com/vi/aBpbQPCw9wU/mqdefault.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.youtube.com/watch?v=aBpbQPCw9wU" target="_blank" rel="noopener">The Surprising “Riskiest” to “Safest” LLMs with Aymara</a></h3>
+              <p class="post-date">Interview · October 2025 · Cities Decoded Podcast</p>
+              <p class="post-excerpt">Walkthrough of two Aymara studies: our LLM Risk &amp; Responsibility Matrix evaluating safety across 20 models (with 76% failure on privacy/impersonation), and our multimodal gender bias analysis of 13 image generators showing systematic stereotype amplification—plus discussion of why independent benchmarking matters and how enterprises should approach AI safety evaluation.</p>
+              <p class="platform-links"><a href="https://www.youtube.com/watch?v=aBpbQPCw9wU" target="_blank" rel="noopener">YouTube</a><span class="sep">·</span><a href="https://open.spotify.com/episode/4ujX4p0ACn0nX0YLDmdLGi?si=kivnuphCTW6HDdlsQF2BSw" target="_blank" rel="noopener">Spotify</a><span class="sep">·</span><a href="https://podcasts.apple.com/us/podcast/s1-e17-the-surprising-riskiest-to-safest-llms-with-aymara/id1796505396?i=1000730392836" target="_blank" rel="noopener">Apple Podcasts</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="/assets/img/data_latam.png" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.datalatam.com/122/" target="_blank" rel="noopener">Datos de la seguridad y el sesgo en 37 modelos de IA generativa</a></h3>
+              <p class="post-date">Interview · October 2025 · Data Latam Podcast</p>
+              <p class="post-excerpt">Discussion of Aymara's AI safety evaluation tools and key findings from our LLM Risk and Responsibility Matrix, including systemic vulnerabilities in professional advice disclaimers and privacy/impersonation risks, plus multimodal gender bias assessments showing how design choices can mitigate stereotypes.</p>
+              <p class="platform-links"><a href="https://www.datalatam.com/122/" target="_blank" rel="noopener">Website</a><span class="sep">·</span><a href="https://podcasts.apple.com/us/podcast/datos-de-la-seguridad-y-el-sesgo-en-37-modelos/id1129424808?i=1000730315514" target="_blank" rel="noopener">Apple Podcasts</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://img.youtube.com/vi/TxDFfmJcIwk/mqdefault.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.youtube.com/watch?v=TxDFfmJcIwk" target="_blank" rel="noopener">AI Alignment</a></h3>
+              <p class="post-date">Interview · April 2025 · Cities Decoded Podcast</p>
+              <p class="post-excerpt">Conversation on Aymara's mission to help developers align generative AI, the importance of flexible and context-sensitive safety tools, and thoughts on AI regulation as an enabler rather than obstacle to innovation, plus reflections on building in the DC tech ecosystem.</p>
+              <p class="platform-links"><a href="https://www.youtube.com/watch?v=TxDFfmJcIwk" target="_blank" rel="noopener">YouTube</a><span class="sep">·</span><a href="https://open.spotify.com/episode/0Ott2QxTbGnwFOtpEcPj7P?si=sBRSoIFqRyaQBk3P1FA5Gg" target="_blank" rel="noopener">Spotify</a><span class="sep">·</span><a href="https://podcasts.apple.com/us/podcast/s1-e6-ai-alignment-with-juan-manuel-contreras/id1796505396?i=1000704592876" target="_blank" rel="noopener">Apple Podcasts</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://img.youtube.com/vi/Esxd3ID2cuU/mqdefault.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.youtube.com/watch?v=Esxd3ID2cuU&amp;t=1285s" target="_blank" rel="noopener">¿Es la IA un reflejo de los prejuicios humanos y una amenaza para la privacidad?</a></h3>
+              <p class="post-date">Talk · December 2024 · ASIPI Conference</p>
+              <p class="post-excerpt">Demonstration of how generative AI reflects human biases, including a live IP infringement exercise with DALL·E 3 and findings from my Harvard research showing GPT-4's gender bias in hiring scenarios—plus a framework for measuring and mitigating bias through data selection, output filtering, and systematic testing.</p>
+              <p class="platform-links"><a href="https://www.youtube.com/watch?v=Esxd3ID2cuU&amp;t=1285s" target="_blank" rel="noopener">YouTube</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://img.youtube.com/vi/elpfPi0NxNo/mqdefault.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.youtube.com/watch?v=elpfPi0NxNo" target="_blank" rel="noopener">AI For Impact Panel</a></h3>
+              <p class="post-date">Panel · September 2024 · Halcyon Innovation Summit</p>
+              <p class="post-excerpt">I outlined a three-step framework for AI governance—defining use-case-specific policies, assigning cross-functional responsibilities, and implementing measurement systems—and discussed how the lack of comprehensive regulation leaves organizations dependent on generic model safeguards, plus my view that AI's greatest promise is democratizing access to medical, legal, and financial advice.</p>
+              <p class="platform-links"><a href="https://www.youtube.com/watch?v=elpfPi0NxNo" target="_blank" rel="noopener">YouTube</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="/assets/img/data_latam.png" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://datalatam.com/103/" target="_blank" rel="noopener">De psicología y neurociencia a emprender en IA Generativa</a></h3>
+              <p class="post-date">Interview · September 2024 · Data Latam Podcast</p>
+              <p class="post-excerpt">Introduction to Aymara and my path from cognitive neuroscience at Harvard to AI safety, discussing how my research on implicit bias and Cara's experience with algorithmic responsibility at Spotify led us to build tools for safer GenAI deployments, with focus on Latin America and Spanish-speaking markets.</p>
+              <p class="platform-links"><a href="https://datalatam.com/103/" target="_blank" rel="noopener">Website</a><span class="sep">·</span><a href="https://open.spotify.com/episode/5GDSD3GbJlJtEaLiFa8wmj?si=8b4394a49b5f4e04" target="_blank" rel="noopener">Spotify</a><span class="sep">·</span><a href="https://podcasts.apple.com/us/podcast/de-psicolog%C3%ADa-y-neurociencia-a-emprender-en/id1129424808?i=1000651011659" target="_blank" rel="noopener">Apple Podcasts</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://img.youtube.com/vi/LvkNxSeML7w/mqdefault.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.youtube.com/watch?v=LvkNxSeML7w&amp;t=1982s" target="_blank" rel="noopener">Ethical and Safety Considerations in AI Use</a></h3>
+              <p class="post-date">Talk · June 2024 · ASIPI Conference</p>
+              <p class="post-excerpt">Presentation on operationalizing generative AI alignment for enterprises—covering how to define alignment across legal, compliance, and engineering teams, measure it through bias testing, hallucination detection, and boundary compliance, and maintain it through continuous monitoring and realignment processes.</p>
+              <p class="platform-links"><a href="https://www.youtube.com/watch?v=LvkNxSeML7w&amp;t=1982s" target="_blank" rel="noopener">YouTube</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://img.youtube.com/vi/SN-ZZEso1tI/mqdefault.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.youtube.com/watch?v=SN-ZZEso1tI&amp;t" target="_blank" rel="noopener">Legal data science at Uber</a></h3>
+              <p class="post-date">Interview · May 2021 · The Data Standard</p>
+              <p class="post-excerpt">Deep dive into legal data science at Uber—how my team supports litigation, regulation, and competition work by translating legal questions into data-driven analyses, plus thoughts on generalist vs. specialist team structures and navigating imposter syndrome.</p>
+              <p class="platform-links"><a href="https://www.youtube.com/watch?v=SN-ZZEso1tI&amp;t" target="_blank" rel="noopener">YouTube</a><span class="sep">·</span><a href="https://open.spotify.com/episode/66raCID1speTsTtW1wMhLr?si=bb2f66f8ac0f4af6" target="_blank" rel="noopener">Spotify</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://img.youtube.com/vi/pUAXtb8pSlI/mqdefault.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.youtube.com/watch?v=pUAXtb8pSlI" target="_blank" rel="noopener">Data Science</a></h3>
+              <p class="post-date">Interview · November 2020 · Distopía Podcast</p>
+              <p class="post-excerpt">Conversation on my path from cognitive neuroscience to data science, what data scientists actually do, how recommendation systems shape behavior at scale, and thoughts on AI's future—plus reflections on navigating a Bolivian-American identity.</p>
+              <p class="platform-links"><a href="https://www.youtube.com/watch?v=pUAXtb8pSlI" target="_blank" rel="noopener">YouTube</a><span class="sep">·</span><a href="https://open.spotify.com/episode/753xJxbRPI8QXtU8E6Y3nv?si=cYFxyjVoQ5ypkbbj0pD6dg" target="_blank" rel="noopener">Spotify</a><span class="sep">·</span><a href="https://podcasts.apple.com/us/podcast/data-science-con-juan-manuel-contreras-phd/id1543131650?i=1000501173289" target="_blank" rel="noopener">Apple Podcasts</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="https://img.youtube.com/vi/C9t6bhLJd7M/mqdefault.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://www.youtube.com/watch?v=C9t6bhLJd7M" target="_blank" rel="noopener">Beyond Individual Contribution: How to Lead Data Science Teams</a></h3>
+              <p class="post-date">Talk · August 2019 · ODSC India</p>
+              <p class="post-excerpt">Framework for transitioning from individual contributor to data science leader, drawing on my experience heading data science at the Democratic Party and Even.com—covering team management, setting organizational vision, and practical lessons for new data science leaders.</p>
+              <p class="platform-links"><a href="https://www.youtube.com/watch?v=C9t6bhLJd7M" target="_blank" rel="noopener">YouTube</a></p>
+            </div>
+          </li>
+          <li class="post-item">
+            <img src="/assets/img/money_haha.jpg" alt="" class="post-image" loading="lazy">
+            <div class="post-content">
+              <h3><a href="https://open.spotify.com/episode/20M461Hv6PpESEbVWsItIG?si=673428d6b41f4912" target="_blank" rel="noopener">Needs vs Wants: Humans Gonna Human</a></h3>
+              <p class="post-date">Interview · June 2019 · Money Ha Ha Podcast</p>
+              <p class="post-excerpt">Discussion applying behavioral science to personal finance—explaining how cognitive biases like opportunity cost neglect, psychological pricing, and loss aversion shape spending decisions, with practical strategies for distinguishing needs from wants.</p>
+              <p class="platform-links"><a href="https://open.spotify.com/episode/20M461Hv6PpESEbVWsItIG?si=673428d6b41f4912" target="_blank" rel="noopener">Spotify</a></p>
+            </div>
+          </li>
+      <!-- /list -->
     </ul>
   </main>
 
@@ -69,6 +170,6 @@
     </div>
   </footer>
 
-  <script src="/assets/js/site.js?v=20260622" defer></script>
+  <script src="/assets/js/site.js?v=20261224" defer></script>
 </body>
 </html>

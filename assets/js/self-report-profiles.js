@@ -3,7 +3,7 @@
 // Vanilla SVG, no dependencies.
 (function () {
   const MOUNT_ID = 'self-report-profiles-viz';
-  const DATA_URL = '/assets/data/factor_scores.csv';
+  const DATA_URL = '/assets/data/factor_scores.csv?v=20261224';
   const FACTORS = [
     { key: 'RE', label: 'Responsiveness', highPole: 'more responsive' },
     { key: 'DE', label: 'Deference', highPole: 'more deferential' },
@@ -15,8 +15,8 @@
   // Okabe-Ito colorblind-safe palette × 4 dash styles = 32 distinct combos before repeating.
   const PALETTE = ['#0072B2', '#D55E00', '#009E73', '#CC79A7', '#E69F00', '#56B4E9', '#F0E442', '#000000'];
   const DASH_STYLES = ['none', '6 3', '2 3', '6 3 2 3'];
-  const Y_MIN = -3.5;
-  const Y_MAX = 3.5;
+  const Y_MIN = -4.5;
+  const Y_MAX = 4.5;
 
   function parseCSV(text) {
     const lines = text.trim().split(/\r?\n/);
@@ -63,7 +63,7 @@
     const y = (z) => M.top + ((Y_MAX - z) / (Y_MAX - Y_MIN)) * innerH;
 
     // Y-axis gridlines + labels at integer ticks.
-    for (let z = -3; z <= 3; z++) {
+    for (let z = -4; z <= 4; z++) {
       const yy = y(z);
       svg.appendChild(svgEl('line', {
         x1: M.left, x2: M.left + innerW, y1: yy, y2: yy,
@@ -202,7 +202,7 @@
           <div class="srp-chart" aria-live="polite"></div>
           <div class="srp-tooltip" role="status" aria-live="polite"></div>
           <p class="srp-legend"></p>
-          <p class="srp-caption">Self-report profiles across five LLM-native factors. Z-scores are relative to the 25-model pool. Data from Contreras (2026).</p>
+          <p class="srp-caption">Self-report profiles across five LLM-native factors. Z-scores are relative to the 25-model pool. Data from Contreras (2026), Table 24.</p>
         </div>
         <aside class="srp-controls" aria-label="Model selection">
           <div class="srp-controls-head">

@@ -2,6 +2,7 @@
   "talks": [
     {
       "title": "Datos de la seguridad y el sesgo en 37 modelos de IA generativa",
+      "lang": "es",
       "date": "2025-10-05",
       "type": "interview",
       "venue": "Data Latam Podcast",
@@ -15,6 +16,7 @@
     },
     {
       "title": "De psicología y neurociencia a emprender en IA Generativa",
+      "lang": "es",
       "date": "2024-09-10",
       "type": "interview",
       "venue": "Data Latam Podcast",
@@ -56,6 +58,7 @@
     },
     {
       "title": "¿Es la IA un reflejo de los prejuicios humanos y una amenaza para la privacidad?",
+      "lang": "es",
       "date": "2024-12-11",
       "type": "talk",
       "venue": "ASIPI Conference",

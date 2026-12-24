@@ -29,6 +29,9 @@ jobs:
       - name: Update Medium posts
         run: node scripts/update-medium-posts.js
       
+      - name: Write lists into the pages
+        run: node scripts/render-lists.js
+      
       - name: Commit and push changes
         run: |
           git config --local user.email "action@github.com"
@@ -38,7 +41,7 @@ jobs:
             echo "No changes to writing.json"
           else
             echo "Updating writing.json..."
-            git add content/writing.json
+            git add content/writing.json index.html es/index.html writing/index.html speaking/index.html
             git commit -m "chore: update medium posts"
             git push origin main
           fi

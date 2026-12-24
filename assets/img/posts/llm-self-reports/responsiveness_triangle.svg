@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 75 600 405" role="img" aria-labelledby="title desc">
   <title id="title">The Responsiveness measurement triangle</title>
-  <desc id="desc">Three measurement methods — Instrument, LLM Judges, and Humans — connected by their pairwise correlations. Instrument and Judges correlate at r=0.53. Judges and Humans correlate at r=0.59. Instrument and Humans correlate at r=0.04, near zero.</desc>
+  <desc id="desc">Three measurement methods — Instrument, LLM Judges, and Humans — connected by their pairwise correlations. Instrument and Judges correlate at r=0.53. Judges and Humans correlate at r=0.59. Instrument and Humans correlate at r=0.18, not reliably different from zero.</desc>
 
   <!-- Edges (drawn first so they sit behind nodes) -->
 
@@ -14,11 +14,11 @@
   <rect x="385" y="240" width="80" height="28" rx="4" fill="#ffffff"/>
   <text x="425" y="259" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1a365d">r = .59</text>
 
-  <!-- Edge: Instrument <-> Humans (r = .04), top-left to bottom — the anomaly -->
-  <line x1="170" y1="140" x2="300" y2="370" stroke="#cbd5e0" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <!-- Edge: Instrument <-> Humans (r = .18), top-left to bottom — the weak link -->
+  <line x1="170" y1="140" x2="300" y2="370" stroke="#a0aec0" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
   <rect x="135" y="240" width="80" height="28" rx="4" fill="#ffffff"/>
-  <text x="175" y="259" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#718096">r = .04</text>
-  <text x="175" y="280" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-style="italic" fill="#718096">no relationship</text>
+  <text x="175" y="259" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#4a5568">r = .18</text>
+  <text x="175" y="280" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-style="italic" fill="#4a5568">not reliable</text>
 
   <!-- Nodes -->
 
@@ -39,5 +39,5 @@
 
   <!-- Caption -->
   <text x="300" y="445" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#4a5568">Pairwise correlations on Responsiveness, across 25 models.</text>
-  <text x="300" y="463" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#4a5568">Self-report tracks LLM judges, but not the humans the judges otherwise agree with.</text>
+  <text x="300" y="463" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#4a5568">Self-report tracks the LLM judges more closely than the humans.</text>
 </svg>
