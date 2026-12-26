@@ -267,7 +267,7 @@ const put$ = (sel, html) => { const e = $(sel); if (e && e._h !== html) { e._h =
 
 function home() {
   const code = (location.hash.slice(1).toUpperCase().match(/^[A-Z]{5}$/) || [''])[0];
-  show('home', `<div class="grow"></div>${ART}<h1>Scribble Chain</h1>
+  show('home', `<div class="grow"></div>${ART}<h1>Fam Jam Scribble</h1>
   <p>Write something silly. Someone draws it, the next person guesses the drawing, and it only gets worse from there.</p>
   <form class="stack"><input id="nm" maxlength="14" placeholder="Your name" aria-label="Your name" autocomplete="given-name" enterkeyhint="done">
   ${code ? `<button class="go">Join game ${code}</button><button type="button" class="link" id="fresh">Start a different game</button>`
@@ -302,7 +302,7 @@ function lobby() {
     <button id="inv">Send the link</button><h2 id="cnt"></h2><ul class="folk" id="fk"></ul>${isHost ? `<button class="go" id="st">Start</button><div class="set"><span>Passes</span><div class="seg" id="ln"></div><span>Pace</span><div class="seg" id="pc"></div></div><p class="note">Keep this phone awake and on this page. It runs the game.</p>` : '<p class="note">The host starts the game when everyone is in.</p>'}`);
     const q = qrcode(0, 'M'); q.addData(url); q.make(); $('#qr').innerHTML = q.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
     $('#inv').onclick = async () => {
-      try { if (navigator.share) return await navigator.share({ title: 'Scribble Chain', url }); await navigator.clipboard.writeText(url); $('#inv').textContent = 'Link copied'; }
+      try { if (navigator.share) return await navigator.share({ title: 'Fam Jam Scribble', url }); await navigator.clipboard.writeText(url); $('#inv').textContent = 'Link copied'; }
       catch (e) { if (e.name !== 'AbortError') $('#inv').textContent = url; }
     };
     if (isHost) $('#st').onclick = start;
